@@ -1,13 +1,10 @@
 # Base de dados — Painel de candidaturas a governador no Brasil (2014-2026)
 
-[![DOI](https://zenodo.org/badge/DOI/PENDENTE.svg)](#)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24834723.svg)](https://doi.org/10.5281/zenodo.24834723)
 
 Produto do projeto **"Promessas sem lastro: seleção eleitoral e verificabilidade nos
 planos de governo estaduais (2014-2026)"** (Felipe Rodrigues Braga; Luiz Felipe
 Bezerra Lopes).
-
-> O selo de DOI acima será atualizado assim que o Zenodo gerar o identificador
-> definitivo a partir da primeira *release* deste repositório.
 
 ## Arquivos
 
@@ -58,8 +55,8 @@ arquivo [`LICENSE`](LICENSE).
 Veja [`CITATION.cff`](CITATION.cff), ou use o botão "Cite this repository" no GitHub.
 
 Braga, Felipe Rodrigues; Lopes, Luiz Felipe Bezerra. *Base de dados — Painel de
-candidaturas a governador no Brasil (2014-2026)*. Zenodo, 2026.
-DOI: [a definir após a primeira release].
+candidaturas a governador no Brasil (2014-2026)* (Versão 1.0.0). Zenodo, 2026.
+https://doi.org/10.5281/zenodo.24834723
 
 ## Produtos relacionados
 

@@ -4,13 +4,14 @@ type: dataset
 title: "Base de dados — Painel de candidaturas a governador no Brasil (2014-2026)"
 version: 1.0.0
 date-released: "2026-12-04"
+doi: 10.5281/zenodo.24834723
 authors:
   - family-names: Braga
     given-names: Felipe Rodrigues
   - family-names: Lopes
     given-names: Luiz Felipe Bezerra
 license: CC-BY-4.0
-repository-code: "https://github.com/REPLACE_OWNER/REPLACE_REPO"
+repository-code: "https://github.com/felipe-braga-cp/painel-governador-2014-2026"
 abstract: >
   Painel de 825 candidaturas a governador no Brasil, em uma das 27 unidades
   federativas, em um dos quatro ciclos eleitorais (2014, 2018, 2022, 2026),
