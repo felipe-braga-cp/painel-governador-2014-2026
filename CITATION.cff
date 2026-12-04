@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Se você usar este conjunto de dados, por favor cite-o conforme abaixo."
+type: dataset
+title: "Base de dados — Painel de candidaturas a governador no Brasil (2014-2026)"
+version: 1.0.0
+date-released: "2026-12-04"
+authors:
+  - family-names: Braga
+    given-names: Felipe Rodrigues
+  - family-names: Lopes
+    given-names: Luiz Felipe Bezerra
+license: CC-BY-4.0
+repository-code: "https://github.com/REPLACE_OWNER/REPLACE_REPO"
+abstract: >
+  Painel de 825 candidaturas a governador no Brasil, em uma das 27 unidades
+  federativas, em um dos quatro ciclos eleitorais (2014, 2018, 2022, 2026),
+  cruzando bases de candidatos e de resultados eleitorais do TSE com um índice
+  de verificabilidade empírica (IBE) extraído dos planos de governo de cada
+  candidatura. Produto do projeto "Promessas sem lastro: seleção eleitoral e
+  verificabilidade nos planos de governo estaduais (2014-2026)".
+keywords:
+  - ciência política
+  - eleições
+  - planos de governo
+  - accountability
+  - Brasil
